@@ -1,159 +1,159 @@
 # ⚙️ Patient Vital Monitoring
 
-A scalable healthcare **Data Engineering Pipeline** built using **Medallion Architecture (Bronze, Silver, Gold layers)** for processing and analyzing patient vital data. The project demonstrates modern ETL workflows, cloud-based analytics, and structured healthcare data processing on Google Cloud Platform (GCP).
+An end-to-end real-time healthcare **Data Engineering Project** built on **Google Cloud Platform (GCP)** using **Medallion Architecture (Bronze, Silver, Gold layers)**. The system processes patient vital data through scalable ETL pipelines, supports continuous data growth, and delivers insights through a **Power BI dashboard**.
 
 ---
 
 # 🚀 Project Overview
 
-This project focuses on building a healthcare analytics pipeline capable of:
+This project simulates a real-world healthcare data platform where patient vital records are:
 
-- Ingesting patient vital records
-- Processing and cleaning healthcare datasets
-- Transforming raw data into analytics-ready insights
-- Implementing layered Data Lake architecture
-- Enabling scalable cloud-based analytics
+- Ingested in **real-time**
+- Processed through a multi-layer Data Lake architecture
+- Cleaned and transformed using ETL pipelines
+- Stored in analytics-ready formats
+- Continuously updated as new data increases
+- Visualized using Power BI dashboards
 
-The pipeline follows the **Bronze → Silver → Gold** data engineering pattern for efficient data management and transformation.
+The pipeline is deployed on **GCP** and is designed to be **scalable**, meaning as data volume increases, the system automatically handles and processes it efficiently.
 
 ---
 
-# 🏗️ Architecture
+# 🏗️ End-to-End Architecture
 
 ```text
-Raw Patient Data
-        ↓
-┌─────────────────┐
-│ Bronze Layer    │
-│ Raw Ingestion   │
-└─────────────────┘
-        ↓
-┌─────────────────┐
-│ Silver Layer    │
-│ Cleaned Data    │
-│ Validation      │
-└─────────────────┘
-        ↓
-┌─────────────────┐
-│ Gold Layer      │
-│ Analytics       │
-│ Reporting       │
-└─────────────────┘
+Real-Time Patient Data Stream
+            ↓
+┌────────────────────┐
+│ Data Ingestion     │
+│ Python ETL        │
+└────────────────────┘
+            ↓
+┌────────────────────┐
+│ Bronze Layer      │
+│ Raw Data Storage  │
+└────────────────────┘
+            ↓
+┌────────────────────┐
+│ Silver Layer      │
+│ Cleaned Data      │
+└────────────────────┘
+            ↓
+┌────────────────────┐
+│ Gold Layer        │
+│ Analytics Ready   │
+└────────────────────┘
+            ↓
+┌────────────────────┐
+│ BigQuery          │
+│ Scalable Storage  │
+└────────────────────┘
+            ↓
+┌────────────────────┐
+│ Power BI Dashboard│
+│ Live Insights     │
+└────────────────────┘
 ```
 
 ---
 
-# ⚡ Features
+# ⚡ Key Features
 
-- Real-time patient vital ingestion
-- Automated ETL workflows
-- Bronze, Silver, Gold layered architecture
-- Healthcare data cleaning & transformation
-- Cloud-based analytics pipeline
-- Scalable data processing workflows
-- Analytics-ready datasets
+- Real-time healthcare data ingestion
+- Fully automated ETL pipeline
+- Medallion Architecture (Bronze, Silver, Gold)
+- Cloud-native deployment on GCP
+- Scalable system that grows with data volume
+- BigQuery-based analytics engine
+- Interactive Power BI dashboards
+- End-to-end production-style data pipeline
+
+---
+
+# ☁️ GCP Services Used
+
+| Service | Purpose |
+|----------|---------|
+| Google Cloud Platform (GCP) | Cloud infrastructure |
+| Cloud Storage | Data Lake storage |
+| BigQuery | Scalable data warehouse |
+| Python | ETL processing |
+| SQL | Data transformation |
+| Power BI | Visualization & reporting |
 
 ---
 
 # 🛠️ Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| Python | Data Processing |
-| GCP | Cloud Platform |
-| BigQuery | Data Warehouse |
-| SQL | Querying & Transformation |
-| Pandas | Data Manipulation |
-| ETL Pipelines | Workflow Automation |
-
----
-
-# 📂 Project Structure
-
-```bash
-Patient-Vital-Monitoring/
-│
-├── data/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
-│
-├── notebooks/
-│
-├── scripts/
-│   ├── ingestion.py
-│   ├── transformation.py
-│   └── analytics.py
-│
-├── sql/
-│
-├── requirements.txt
-│
-└── README.md
+```text
+Python • GCP • BigQuery • SQL • Pandas • Power BI • ETL Pipelines
 ```
 
 ---
 
-# 🔄 Data Pipeline Workflow
+# 🔄 Pipeline Workflow
 
 ## 🥉 Bronze Layer
-- Stores raw patient vital records
-- Maintains original source data
-- Initial ingestion from healthcare datasets
+- Raw patient data ingestion in real-time
+- Stores unprocessed data
+- Acts as source of truth
 
 ## 🥈 Silver Layer
-- Cleans and validates datasets
-- Handles missing values and inconsistencies
-- Standardizes healthcare records
+- Data cleaning and validation
+- Handles missing values & inconsistencies
+- Standardized structured data
 
 ## 🥇 Gold Layer
-- Creates analytics-ready datasets
-- Aggregated reporting tables
-- Business intelligence & dashboard support
+- Aggregated analytics-ready data
+- Business and healthcare insights
+- Optimized for reporting
 
 ---
 
-# 📊 Sample Use Cases
+# 📊 Power BI Dashboard
 
-- Patient health monitoring
-- Healthcare analytics dashboards
-- Vital trend analysis
-- Hospital reporting systems
-- Cloud-based healthcare data warehousing
+An interactive **Power BI dashboard** is connected to the Gold layer for real-time healthcare insights.
 
----
-
-# ☁️ Cloud Integration
-
-This project leverages **Google Cloud Platform (GCP)** services for scalable data storage and analytics:
-
-- BigQuery for analytics
-- Cloud-based ETL workflows
-- Structured healthcare data processing
+### Features:
+- Patient health trend analysis
+- KPI monitoring (vitals tracking)
+- Dynamic filters & slicing
+- Real-time updated visuals as data increases
 
 ---
 
-# 📈 Future Improvements
+# 📈 Scalability & Real-Time Processing
 
-- Real-time streaming with Pub/Sub
-- Apache Airflow orchestration
-- Data quality monitoring
-- ML-based anomaly detection
-- Interactive healthcare dashboards
+- Built for **real-time data ingestion**
+- System automatically handles increasing data volume
+- GCP ensures elastic scalability
+- BigQuery enables fast querying on large datasets
+- Architecture supports continuous data growth without performance issues
 
 ---
 
-# 🤝 Contributing
+# 🚀 Deployment
 
-Contributions are welcome!
+- Fully deployed on **Google Cloud Platform**
+- Real-time pipeline execution
+- Scalable cloud-based storage & processing
+- End-to-end automated workflow from ingestion → dashboard
 
-Feel free to fork the repository and submit pull requests.
+---
+
+# 📌 Use Cases
+
+- Patient monitoring systems
+- Hospital analytics platforms
+- Real-time healthcare dashboards
+- Scalable healthcare data warehouses
+- Clinical decision support systems
 
 ---
 
 # 📬 Contact
 
-### Abhay Chand
+## Abhay Chand
 
 - LinkedIn: https://linkedin.com/in/abhay-chand
 - Portfolio: https://chndabhy.netlify.app/
